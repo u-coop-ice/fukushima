@@ -85,6 +85,76 @@ if (time() < strtotime("2021-12-01 00:00:00")){
 ?>
 
 
+<h3><strong>新入生ふくふくプラン</strong></h3>
+<!-- <p>全組合員対象のお得なキャンペーンです。<br />
+対象の自動車学校へ普通自動車免許・準中型・自動二輪をお申込みいただくとユニコチャージの特典がもらえるお得なプランです。</p> -->
+
+<p>福島大学に入学する新入生のためのプランです。<br />
+プラン対象の6校にお申込みいただくとユニコへのポイント付与特典がもらえるお得なプランです。</p>
+
+<p>夏休み中に免許を取りたいなら、4月の時期の入校がおすすめ！<br />
+混み始める前に免許を取ろう！</p>
+
+<div class="bold">＜プラン対象校＞</div>
+<ul>
+<li>杉妻自動車学校</li>
+<li>福島自動車学校</li>
+<li>本宮自動車学校</li>
+<li>保原自動車学校</li>
+<li>マツキドライビングスクール福島飯坂校</li>
+<li>富久山自動車学校</li>
+</ul>
+
+
+<h4 class="green">〜ふくふくプランの流れ～(2027年度新入生スケジュール)〜</h4>
+<div class="row center">
+<div class="col-sm-4">
+<div class="panel panel-success">
+	<div class="panel-heading">
+		<strong class="em12">STEP1<br class="hidden-xs">2027年6月30日(水)まで</strong>
+	</div>
+	<div class="panel-body">
+		<?php /*<strong>新入生サポートセンター</strong>で<br class="hidden-xs"><span class="marker yellow thin">エントリー</span></strong> */?>
+		<strong>購買店</strong>で<br class="hidden-xs"><span class="marker yellow thin">お申込み</span>
+	</div>
+</div>
+</div>
+<div class="col-sm-4">
+<div class="panel panel-success">
+	<div class="panel-heading">
+		<strong class="em12">STEP2<br class="hidden-xs">2027年7月9日(金)まで</strong>
+	</div>
+	<div class="panel-body">
+		<strong>購買店</strong>で<br class="hidden-xs"><span class="marker yellow thin">入校する自動車学校を決めてお支払い</span>
+	</div>
+</div>
+</div>
+<div class="col-sm-4">
+<div class="panel panel-success">
+	<div class="panel-heading">
+		<strong class="em12">STEP3<br class="hidden-xs">2027年7月31日(土)まで</strong>
+	</div>
+	<div class="panel-body">
+		<strong>入校する自動車学校</strong>で<br class="hidden-xs"><span class="marker yellow thin">入校手続き</span>
+	</div>
+</div>
+</div>
+
+</div><!-- /row -->
+
+
+<div class="row">
+<div class="col-sm-6">
+<p>
+<a class="btn btn-info btn-block" href="https://career.u-coop.or.jp/menkyo/" target="_blank"><strong class="lead">福島県外の<br class="visible-xs-block">自動車学校はコチラ <i class="fa fa-external-link"></i></strong></a>
+</p>
+</div>
+</div>
+
+<br />
+
+
+
 
 
 <h3><strong>取るなら年内！秋の通学制運転免許キャンペーン</strong></h3>
