@@ -56,8 +56,9 @@ include $rootpath . '/GI/include/header.php';
 <h2>１．ふくしまっぷ</h2>
 <p class="">「福島の魅力を伝えて福島のイメージアップを図りたい！」という想いから【ふくしまっぷ】を作成しました。福島県出身の人も、そうでない人も、ふくしまっぷが福島について知るきっかけになり、より福島県を堪能してもらえたら嬉しいです！みなさんもふくしまloverになりましょう！</p>
 
+
 <div class="embed-responsive embed-responsive-16by9">
-<iframe src="https://www.google.com/maps/d/u/3/embed?mid=1I7Ml0BgmEzsQAvIaWW-uu0faxPZIO8g&ehbc=2E312F&noprof=1" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade">
+<iframe src="https://www.google.com/maps/d/u/2/embed?mid=1dgulb6f2cBriapyfG-Zt3s9H-7G0B_w&ehbc=2E312F&noprof=1" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade">
 ></iframe>
 </div>
 <br /><br />
@@ -68,9 +69,8 @@ include $rootpath . '/GI/include/header.php';
 <h2>２．ffマップ</h2>
 <p class="">「みなさんの日常生活に根付いたマップを作成して、生活をより豊かにしたい！」という想いから【福島大学生協学生委員会による福島大学生のためのマップ】（通称ffマップ）を作成しました。日常生活の中で、「病院ってどこだろう？」「遊ぶ場所やおいしい店を知りたい！」という皆さんの想いに応えるために様々なことを発信していきます！是非チェックしてみてください！</p>
 
-
 <div class="embed-responsive embed-responsive-16by9">
-<iframe src="https://www.google.com/maps/d/u/3/embed?mid=1aJFG0WRE6UXxHboFizSj9c6HTwF3m2A&ehbc=2E312F&noprof=1" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade">
+<iframe src="https://www.google.com/maps/d/u/2/embed?mid=1H53PqioSLkQToiK0-f_valeQYIALHik&ehbc=2E312F&noprof=1" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade">
 ></iframe>
 </div>
 		</div><!-- /col-sm-12 -->
