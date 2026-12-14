@@ -57,7 +57,7 @@ include $rootpath . '/GI/include/header.php';
 <p class="">「福島の魅力を伝えて福島のイメージアップを図りたい！」という想いから【ふくしまっぷ】を作成しました。福島県出身の人も、そうでない人も、ふくしまっぷが福島について知るきっかけになり、より福島県を堪能してもらえたら嬉しいです！みなさんもふくしまloverになりましょう！</p>
 
 <div class="embed-responsive embed-responsive-16by9">
-<iframe src="https://www.google.com/maps/d/embed?mid=1lcAQb0kjNQ1TmI7PRlrjRKlreGiXUHs&hl=ja&ehbc=2E312F" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade">
+<iframe src="https://www.google.com/maps/d/u/3/embed?mid=1I7Ml0BgmEzsQAvIaWW-uu0faxPZIO8g&ehbc=2E312F&noprof=1" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade">
 ></iframe>
 </div>
 <br /><br />
@@ -70,7 +70,7 @@ include $rootpath . '/GI/include/header.php';
 
 
 <div class="embed-responsive embed-responsive-16by9">
-<iframe src="https://www.google.com/maps/d/embed?mid=1AJSl7X5N6qeX4pKy_9jdlG5K1NqSlbo&ehbc=2E312F" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade">
+<iframe src="https://www.google.com/maps/d/u/3/embed?mid=1aJFG0WRE6UXxHboFizSj9c6HTwF3m2A&ehbc=2E312F&noprof=1" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade">
 ></iframe>
 </div>
 		</div><!-- /col-sm-12 -->
