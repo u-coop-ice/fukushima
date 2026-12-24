@@ -105,7 +105,7 @@ include  './include/calendar.php';
             
             <tr>
                 <td colspan="2">1階食堂　Dining ReaF</td>
-                <td>024-548-5142</td>
+                <td>024-548-0091</td>
                 <td>9:30～19:00</td>
                 <td>11:00～14:00</td>
                 <td class="">閉店</td>

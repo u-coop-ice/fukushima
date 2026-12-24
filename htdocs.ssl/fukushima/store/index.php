@@ -129,7 +129,7 @@ if ($whatsnew->getList()) {
 <div class="panel panel-default">
 <div class="panel-body">
 <h5 class="top">食堂店</h5>
-<p>TEL: 024-548-5142<br />FAX: 024-548-7200</p>
+<p>TEL: 024-548-0091<br />FAX: 024-548-7200</p>
 </div>
 </div>
 </div>
