@@ -200,7 +200,7 @@ mobile_image('./images/photo_014.jpg', '', 'img img-responsive');
 <div class="box">
 <p class="ttlgreen">Quick Lunch グリーン(クイックランチグリーン)</p>
 <p>福島大学生活協同組合</p>
-<p class="em12"><span class="ttl">TEL</span>024-548-5142</p>
+<p class="em12"><span class="ttl">TEL</span>024-548-0091</p>
 <p>〒960-8151 福島市金谷川1番地 大学会館2F</p>
 
 <p><span class="ttl">平日</span>11:00〜14:00&ensp;<span class="ttl">土日祝</span>休業</p>

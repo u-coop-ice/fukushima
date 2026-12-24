@@ -96,7 +96,7 @@ mobile_image( "./images/reaf_01.jpg", "dining reaf", 'img-responsive gallery' );
 <div class="box">
 		<p class="ttlgreen">Dining ReaF （ダイニング リーフ ）</p>
 		<p>福島大学生活協同組合</p>
-		<p class="em12"><span class="ttl">TEL</span>024-548-5142</p>
+		<p class="em12"><span class="ttl">TEL</span>024-548-0091</p>
 		<p>〒960-8151 福島市金谷川1番地　大学会館1F</p>
 		<p><span class="ttl">平日</span>9:30〜19:00&ensp;<span class="ttl">土</span>11:00〜14:00&ensp;<span class="ttl">日祝</span>休業</p>
 		<p>※長期休暇中は休業です。詳細は&ensp;<a class="btn btn-primary btn-sm" href="/store/time/">営業時間をご確認ください<i class="fa fa-fw fa-chevron-right"></i></a></p>
