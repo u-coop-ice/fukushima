@@ -180,21 +180,21 @@ mobile_image("./images/img_wf_tre.jpg", "トレミール", 'img-responsive');
 
 
 <h3 class="bold">退去セミナー・お部屋探し</h3>
+
 <div class="pad_l">
 <div class="row">
-<div class="col-sm-2 col-xs-4">
-<?php /* 
-<a class="btn btn-info" href="https://www.univcoop-housing.co.jp/room_grad/">卒業後（新社会人）のお部屋探しはこちら <i class="fa fa-external-link"></i></a>
-*/ ?>
+<div class="col-sm-2 col-xs-4 center">
 <?php
 mobile_image("./images/qr_room_grad.png", "退去", 'img-responsive');
 ?>
+<a class="btn btn-success" href="https://www.univcoop-housing.co.jp/room_grad/news/news_detail_56.html" target="_blank">退去準備セミナー<i class="fa fa-fw fa-chevron-right"></i></a>
 </div>
 
-<div class="col-sm-2 col-xs-4">
+<div class="col-sm-2 col-xs-4 center">
 <?php
 mobile_image("./images/qr_room.png", "お部屋探し", 'img-responsive');
 ?>
+<a class="btn btn-success" href="https://www.univcoop-housing.co.jp/room_grad/index.html#Top_main_map" target="_blank">お部屋探し<i class="fa fa-fw fa-chevron-right"></i></a>
 </div>
 
 
