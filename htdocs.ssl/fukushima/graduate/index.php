@@ -33,12 +33,14 @@ echo $whatsnew->getList();
 ?>
 
 
-
+<?php /* 
 <div class="alert alert-danger" role="alert">
 以下に掲載されている情報は2025年度のものです。2026年度に向けてただいま準備中です。<br />
 2025年度卒業生の方は以下の案内からお手続きをお願いします。</div>
+*/ ?>
 
-<h2 id="title_store">2026年3月にご卒業予定のみなさまへ</h2>
+
+<h2 id="title_store">2027年3月にご卒業予定のみなさまへ</h2>
 
 <div class="container">
 <div class="row">
@@ -52,7 +54,7 @@ echo $whatsnew->getList();
 <h3 class="bold">出資金返還</h3>
 <div class="row">
 <div class="col-sm-9 col-xs-12">
-<h5><span class="glyphicon glyphicon-stop" aria-hidden="true"></span>2026年3月に卒業される方</h5>
+<h5><span class="glyphicon glyphicon-stop" aria-hidden="true"></span>2027年3月に卒業される方</h5>
 <p class="pad_l"><a class="btn btn-success" href="https://www.fukushima.u-coop.or.jp/app/member/leave/" target="_blank">出資金返還手続き<i class="fa fa-fw fa-chevron-right"></i></a> を行ってください。<br />
 <span class="rev_ind">※保護者の方とご本人様の二重でお手続きをされている場合があります。<br />
 お手続き前にご家族とご確認をお願いします。</span>
@@ -69,9 +71,9 @@ mobile_image("./images/qr_henkan.png", "出資金返還", 'img-responsive');
 
 <div class="row">
 <div class="col-sm-9 col-xs-12">
-<h5><span class="glyphicon glyphicon-stop" aria-hidden="true"></span>2026年4月以降も福島大学に在籍される方</h5>
+<h5><span class="glyphicon glyphicon-stop" aria-hidden="true"></span>2027年4月以降も福島大学に在籍される方</h5>
 <p class="pad_l">（福島大学院へ進学される方、休学・留年等で卒業予定年が変更となる方、福島大学の職員になる方　が対象です。）<br />
-<a class="btn btn-success" href="https://www.fukushima.u-coop.or.jp/app/member/transit/" target="_blank">組合員情報変更<i class="fa fa-fw fa-chevron-right"></i></a> より卒業予定年の変更手続きを行ってください。</p>
+<a class="btn btn-success" href="https://www.fukushima.u-coop.or.jp/app/member/transit/" target="_blank">諸変更手続き<i class="fa fa-fw fa-chevron-right"></i></a> より卒業予定年の変更手続きを行ってください。</p>
 </div>
 
 <div class="col-sm-2 hidden-xs">
@@ -84,14 +86,14 @@ mobile_image("./images/qr_vc.png", "諸変更", 'img-responsive');
 
 
 <h3 class="bold">学生総合共済</h3>
-<h5><span class="glyphicon glyphicon-stop" aria-hidden="true"></span>2026年3月に卒業される方</h5>
+<h5><span class="glyphicon glyphicon-stop" aria-hidden="true"></span>2027年3月に卒業される方</h5>
 <p class="pad_l">「CO･OP学生総合共済　新社会人コース」は、CO・OP学生総合共済加入者の方が継続できる専用コースです。新社会人になっても保障が途切れることなく、ケガや病気の「もしも」にそなえられ、おすすめです。<br />詳しくはお送りした資料または以下ホームページを必ずご確認ください。</p>
 <p class="pad_l"><a class="btn btn-info" href="https://kyosai.univcoop.or.jp/new-working/" target="_blank">CO･OP学生総合共済　新社会人コース <i class="fa fa-external-link"></i></a></p>
 <p class="pad_l"><a class="btn btn-info" href="https://shakaijin110.jp/" target="_blank">新社会人生活110番 <i class="fa fa-external-link"></i></a></p>
 
-<h5><span class="glyphicon glyphicon-stop" aria-hidden="true"></span>2026年4月以降も福島大学に在籍される方</h5>
-<p class="pad_l">CO･OP学生総合共済・学生賠償責任保険・就学費用保障保険・学生生活110番等の加入期間は2026年3月で終了します。<br />
-2025年12月～2026年1月頃にご実家に案内が送付されますので、保障継続の手続きを行ってください。<br />
+<h5><span class="glyphicon glyphicon-stop" aria-hidden="true"></span>2027年4月以降も福島大学に在籍される方</h5>
+<p class="pad_l">CO･OP学生総合共済・学生賠償責任保険・就学費用保障保険・学生生活110番等の加入期間は2027年3月で終了します。<br />
+2026年12月～2027年1月頃にご実家に案内が送付されますので、保障継続の手続きを行ってください。<br />
 以下ホームページもご確認ください。</p>
 <p class="pad_l"><a href="https://kyosai.univcoop.or.jp/procedure/graduation.html" target="_blank">https://kyosai.univcoop.or.jp/procedure/graduation.html <i class="fa fa-external-link"></i></a></p>
 <strong class="pad_l red">毎年、お手続きを忘れてしまい「保障が終了してしまう」事例がありますのでご注意ください。</strong>
@@ -132,8 +134,8 @@ mobile_image("./images/img_inkan.jpg", "卒業記念印鑑", 'img-responsive img
 <div class="col-sm-8 col-xs-12">
 <p>社会人になってもお手軽お得なインターネットで快適に！</p>
 <ul>
-<li>WiMAX：<a class="btn btn-info btn-xs" href="https://dis.onl/wimaxplusS2612010630/" target="_blank">申し込みサイトはこちら <i class="fa fa-external-link"></i></a> から</li>
-<li>トレミール：<a class="btn btn-info btn-xs" href="https://trepp.jp/shop/products/detail/2" target="_blank">申し込みサイトはこちら <i class="fa fa-external-link"></i></a> から</li>
+<li>WiMAX：<a class="btn btn-info btn-xs" href="https://dis.onl/wimaxplusS2712010630/" target="_blank">申し込みサイトはこちら <i class="fa fa-external-link"></i></a> から</li>
+<li>トレミール：<a class="btn btn-info btn-xs" href="https://trepp.jp/air-2027/" target="_blank">申し込みサイトはこちら <i class="fa fa-external-link"></i></a> から</li>
 </ul>
 </div>
 
@@ -142,7 +144,7 @@ mobile_image("./images/img_inkan.jpg", "卒業記念印鑑", 'img-responsive img
 <?php
 mobile_image("./images/img_wf_wm.jpg", "WiMAX", 'img-responsive');
 ?>
-<a class="btn btn-success btn-sm" href="./pdf/25_wf_wm.pdf" target="_blank"><i class="fa fa-file-pdf-o"></i> チラシはこちら <i class="fa fa-fw fa-chevron-right"></i></a>
+<a class="btn btn-success btn-sm" href="./pdf/27_wf_wm.pdf" target="_blank"><i class="fa fa-file-pdf-o"></i> チラシはこちら <i class="fa fa-fw fa-chevron-right"></i></a>
 </p>
 </div>
 <div class="col-sm-2 col-xs-4">
@@ -150,7 +152,7 @@ mobile_image("./images/img_wf_wm.jpg", "WiMAX", 'img-responsive');
 <?php
 mobile_image("./images/img_wf_tre.jpg", "トレミール", 'img-responsive');
 ?>
-<a class="btn btn-success btn-sm" href="./pdf/25_wf_tre.pdf" target="_blank"><i class="fa fa-file-pdf-o"></i> チラシはこちら <i class="fa fa-fw fa-chevron-right"></i></a>
+<a class="btn btn-success btn-sm" href="./pdf/27_wf_tre.pdf" target="_blank"><i class="fa fa-file-pdf-o"></i> チラシはこちら <i class="fa fa-fw fa-chevron-right"></i></a>
 </p>
 </div>
 </div>
@@ -158,12 +160,45 @@ mobile_image("./images/img_wf_tre.jpg", "トレミール", 'img-responsive');
 
 
 
-<h3 class="bold">お部屋探し</h3>
+
+
+<h3 class="bold">お金のセミナー</h3>
+<dl>
+<dt>＜ 身近なお金のセミナー ＞</dt>
+<dd>日　　時：2027年2月12日(金) 18:00〜19:30</dd>
+<dd>申込締切：2月10日(水)</dd>
+</dl>
+
+<div class="row">
+<?php
+	include $rootpath . '/c/stage/content/seminar.php';
+?>
+</div>
+
+
+
+
+
+<h3 class="bold">退去セミナー・お部屋探し</h3>
 <div class="pad_l">
 <div class="row">
-<div class="col-sm-8 col-xs-12">
-<a class="btn btn-info" href="https://www.univcoop-housing.co.jp/room_grad/">卒業後（新社会人）のお部屋探しはこちら <i class="fa fa-external-link"></i></a></div>
+<div class="col-sm-2 col-xs-4">
+<?php /* 
+<a class="btn btn-info" href="https://www.univcoop-housing.co.jp/room_grad/">卒業後（新社会人）のお部屋探しはこちら <i class="fa fa-external-link"></i></a>
+*/ ?>
+<?php
+mobile_image("./images/qr_room.png", "お部屋探し", 'img-responsive');
+?>
+</div>
 
+<div class="col-sm-2 col-xs-4">
+
+<?php
+mobile_image("./images/qr_room_grad.png", "退去", 'img-responsive');
+?>
+</div>
+
+<?php /* 
 <div class="col-sm-2 col-xs-4">
 <p class="center">
 <?php
@@ -172,6 +207,8 @@ mobile_image("./images/img_room.jpg", "社会人向けお部屋探し", 'img-res
 <a class="btn btn-success btn-sm" href="./pdf/25_room.pdf" target="_blank"><i class="fa fa-file-pdf-o"></i> チラシはこちら <i class="fa fa-fw fa-chevron-right"></i></a>
 </p>
 </div>
+*/ ?>
+
 </div>
 </div>
 
@@ -181,10 +218,19 @@ mobile_image("./images/img_room.jpg", "社会人向けお部屋探し", 'img-res
 <div class="row">
 <div class="col-sm-8 col-xs-12">
 <p class="pad_l">年度末が近づくと引越業者はどこも混み合います。引越業者探しに苦労しないためにも、早めに手配をしましょう。</p>
+
+「<a href="https://art.0123.co.jp/ArtWebTohoku-U-Coop.nsf/" target="_blank">アート引越センター <i class="fa fa-external-link"></i></a>」<br />
+「<a href="https://www.hikkoshi-sakai.co.jp/est/tohoku/" target="_blank">サカイ引越センター <i class="fa fa-external-link"></i></a>」
+
+<?php /*
 <p class="pad_l"><a class="btn btn-info" href="https://art.0123.co.jp/ArtWebTohoku-U-Coop.nsf/" target="_blank">アート引越センター <i class="fa fa-external-link"></i></a></p>
 <p class="pad_l"><a class="btn btn-info" href="https://www.hikkoshi-sakai.co.jp/est/tohoku/" target="_blank">サカイ引越センター <i class="fa fa-external-link"></i></a></p>
+ */ ?>
 </div>
 
+
+
+<?php /*
 <div class="col-sm-2 col-xs-4">
 <p class="center">
 <?php
@@ -201,18 +247,11 @@ mobile_image("./images/img_move_sakai.jpg", "お引越し サカイ", 'img-respo
 ?>
 <a class="btn btn-success btn-sm" href="./pdf/25_move_sakai.pdf" target="_blank"><i class="fa fa-file-pdf-o"></i> チラシはこちら <i class="fa fa-fw fa-chevron-right"></i></a>
 </p>
-</div>
+</div> */ ?>
 </div>
 
+	
 
-<?php /*
-<h3 class="bold">お金のはなしセミナー（2月開催）のご案内</h3>
-<h5><span class="glyphicon glyphicon-stop" aria-hidden="true"></span>お金のはなし（要申込）</h5>
-<p class="pad_l">
-<a class="btn btn-info" href="https://career.u-coop.or.jp/app/reserve/?cd=zc16eT72" target="_blank">ご視聴の申込みはこちら <i class="fa fa-external-link"></i></a></p>
-<p class="pad_l">卒業前に知っておきたいお金のはなしをオンラインで配信します。<br />
-学生はもちろん保護者の皆様の参加もOKです。</p>
-*/ ?>
 
 
 <h3 class="bold">スーツ</h3>
