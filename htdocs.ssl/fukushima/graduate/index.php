@@ -187,27 +187,16 @@ mobile_image("./images/img_wf_tre.jpg", "トレミール", 'img-responsive');
 <a class="btn btn-info" href="https://www.univcoop-housing.co.jp/room_grad/">卒業後（新社会人）のお部屋探しはこちら <i class="fa fa-external-link"></i></a>
 */ ?>
 <?php
-mobile_image("./images/qr_room.png", "お部屋探し", 'img-responsive');
-?>
-</div>
-
-<div class="col-sm-2 col-xs-4">
-
-<?php
 mobile_image("./images/qr_room_grad.png", "退去", 'img-responsive');
 ?>
 </div>
 
-<?php /* 
 <div class="col-sm-2 col-xs-4">
-<p class="center">
 <?php
-mobile_image("./images/img_room.jpg", "社会人向けお部屋探し", 'img-responsive');
+mobile_image("./images/qr_room.png", "お部屋探し", 'img-responsive');
 ?>
-<a class="btn btn-success btn-sm" href="./pdf/25_room.pdf" target="_blank"><i class="fa fa-file-pdf-o"></i> チラシはこちら <i class="fa fa-fw fa-chevron-right"></i></a>
-</p>
 </div>
-*/ ?>
+
 
 </div>
 </div>
